@@ -1,0 +1,205 @@
+/* Custom Brutalist Nav Buttons */
+.btn-brutal {
+    display: inline-block;
+    background: var(--pure-white);
+    color: var(--dark-ink);
+    border: 2px solid var(--dark-ink);
+    padding: 8px 20px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    box-shadow: 4px 4px 0px var(--theme-amber); /* Yellow shadow on black background */
+    transition: all 0.2s ease;
+}
+
+.btn-brutal:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px var(--theme-amber);
+    color: var(--dark-ink);
+    background: var(--pure-white);
+}
+
+/* Fix for the Navbar Toggler icon color */
+.navbar-toggler-icon {
+    filter: invert(1) brightness(2); /* Makes the "hamburger" white */
+}
+
+/* 1. THEME VARIABLES */
+:root {
+    --theme-amber: #FFC107; /* Your signature yellow */
+    --dark-ink: #212529;   /* Deep charcoal/black */
+    --pure-white: #ffffff;
+    --border-width: 3px;
+}
+
+/* 2. GLOBAL RESET */
+body {
+    background-color: var(--theme-amber);
+    color: var(--dark-ink);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    margin: 0;
+    transition: background-color 0.3s ease;
+}
+
+.site-wrapper {
+    background-color: var(--theme-amber);
+}
+
+/* 3. TYPOGRAPHY */
+.fw-black { font-weight: 900; }
+.tracking-widest { letter-spacing: 0.3em; }
+
+h1, h2, h3 {
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+/* 4. CARDS & CONTAINERS */
+.post-card, .reading-card {
+    background: var(--pure-white);
+    border: var(--border-width) solid var(--dark-ink);
+    border-radius: 0; /* Sharp edges for that technical B.Tech look */
+    box-shadow: 8px 8px 0px var(--dark-ink); /* The Brutalist shadow */
+    transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.post-card:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 12px 12px 0px var(--dark-ink);
+}
+
+/* 5. BUTTONS & LINKS */
+.btn-rule-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 0;
+    text-decoration: none;
+    color: var(--dark-ink);
+    border-bottom: var(--border-width) solid var(--dark-ink);
+    transition: 0.3s ease;
+}
+
+.btn-rule-link:hover {
+    color: #212529;
+    padding-left: 10px;
+    border-color: #212529;
+}
+
+.plus-icon {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* 6. BLOG CONTENT STYLING */
+/* This makes the HTML from your posts.js look great */
+.blog-content p {
+    margin-bottom: 1.5rem;
+    line-height: 1.8;
+}
+
+.blog-content h3 {
+    margin-top: 2.5rem;
+    font-weight: 800;
+    border-left: 5px solid var(--theme-amber);
+    padding-left: 15px;
+}
+
+.blog-content ul {
+    margin-bottom: 2rem;
+    padding-left: 1.2rem;
+}
+
+/*why page style*/
+.section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #212529;
+    }
+    .subtitle {
+      font-size: 1rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #212529;
+    }
+    .entry {
+      background-color: #212529;
+      color: #ffc107;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      border: 2px solid #fff;
+      box-shadow: 6px 6px 0 #fff;
+    }
+    .entry h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: #ffc107;
+    }
+    .entry p {
+      margin-bottom: 0.5rem;
+      color: #fff; /* white text inside paragraphs for readability */
+    }
+
+    /*contact page styling*/
+    .section-title {
+      font-size: 3.5rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: #212529;
+      letter-spacing: 3px;
+    }
+    .subtitle {
+      font-size: 1rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: #212529;
+      margin-top: 0.5rem;
+    }
+ 
+    .contact-links {
+      max-width: 600px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .contact-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      background-color: #212529;
+      color: #ffc107;
+      border: 2px solid #fff;
+      padding: 0.75rem 1.5rem;
+      margin: 1rem 0;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-decoration: none;
+      box-shadow: 4px 4px 0 #fff;
+      transition: all 0.3s ease;
+    }
+    .contact-btn:hover {
+      background-color: #ffc107;
+      color: #212529;
+    }
+    .contact-btn img {
+      height: 20px;
+      width: 20px;
+    }
+    .back-home {
+      margin-top: 3rem;
+      text-align: center;
+    }
+    .back-home a {
+      background-color: #212529;
+      color: #ffc107;
+      border: 2px solid #fff;
+      padding: 0.75rem 1.5rem;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 4px 4px 0 #fff;
+    }
+    .back-home a:hover {
+      background-color: #ffc107;
+      color: #212529;
+    }
+
